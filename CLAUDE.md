@@ -16,7 +16,7 @@ PD sink/source chips, boost converters, buck converter, MOSFET level shifters, B
 ## Input section (done)
 - J1 USB-C 16-pin receptacle (HRO TYPE-C-31-M-12). CC1/CC2: R1/R2 5.1 kΩ Rd to GND (not read by MCU).
 - D+ (A6+B6) → IO19, D− (A7+B7) → IO18 (native USB for flashing).
-- VBUS → F1 polyfuse 1812 → +5V. **Value field still says "1812" — set to hold current (2 A hold).**
+- VBUS → F1 polyfuse 1812, 2 A hold (RUILON SMD1812P200TF/16, ~1.1 mm tall) → +5V.
 - On +5V: D1 SMF5V0A TVS, C3 10 µF, C4 100 nF. Keep ≤10 µF directly on VBUS (USB inrush).
 - Shield and GND to ground. All grounds use `power:Earth` symbol (one net, consistent).
 - All passives 0805 SMD.
@@ -28,13 +28,13 @@ PD sink/source chips, boost converters, buck converter, MOSFET level shifters, B
 - 3V3: C5 10 µF + C6 100 nF right at the pin.
 - EN: R10 10 kΩ pull-up + C7 1 µF to GND (auto-start on power).
 - IO8: R9 10 kΩ pull-up. IO2: R8 10 kΩ pull-up (strapping pins).
-- IO9: SW1 (PTS645 SMD tactile) to GND + R6 10 kΩ pull-up — hold for download mode.
+- IO9: SW1 (XKB TS-1187A-B-A-B, 5.1×5.1×1.5 mm SMD tactile) to GND + R6 10 kΩ pull-up — hold for download mode.
 - Unused: IO7, IO10, IO20/RXD, IO21/TXD (keep UART free for debug).
 - Optional: reset button on EN (SW + 0.1 µF + 0 Ω, per Espressif ref fig. 9-1).
 
 ## Output ports (schematic done) — hierarchical sheet `output.kicad_sch` used ×2 (`output-wireless`, `output-headphones`)
-- Board-mounted USB-C **plugs** (intentional — devices plug straight onto the board): P1 headphones (JingTuoJin vertical plug), P2 pad (Molex 105444). Plug has one CC (A5); B5 = VCONN, left open.
-- TPS2553 load switch (U4 pad, U3 headphones): IN 0.1 µF (C10/C8), OUT 150 µF polymer tantalum (C11/C9, KEMET T520D157M010ATE015, 10 V, D case 2.8 mm, `CP_EIA-7343-31_Kemet-D`; sized for USB hot-plug ~140 µF so ports may stay on), EN pull-down 20 kΩ (R14/R12), FAULT pull-up 100 kΩ to 3V3 (R13/R11).
+- Board-mounted USB-C **plugs** (intentional — devices plug straight onto the board): P1 headphones = vertical YIYUAN YTC-TC16S-128 (C2927282, 16P, H 11.94 mm, footprint in project lib `charging_station.pretty`; **has built-in 56 kΩ VBUS→CC (A5) and →B5** — affects CC readings on IO0, can push CC above 3.3 V while port is on), P2 pad = horizontal edge-mount Molex 105444 (sticks out over board edge). Plug has one CC (A5); B5 = VCONN, left open.
+- TPS2553 load switch (U4 pad, U3 headphones): IN 0.1 µF (C10/C8), OUT 150 µF (C11/C9, Murata ECASD61A157M010KA0 polymer aluminium, LCSC C5441002, 10 V, 10 mΩ, D6 case 7.3×4.3×2.8 mm, `CP_EIA-7343-31_Kemet-D`; sized for USB hot-plug ~140 µF so ports may stay on), EN pull-down 20 kΩ (R14/R12), FAULT pull-up 100 kΩ to 3V3 (R13/R11).
   - EN is **active high**. TODO: check IO5/IO1 reset-state pulls in ESP32-C3 datasheet (internal pull-up would fight the 20 kΩ).
   - Datasheet SLVS841G: limit 75 mA–1.7 A typ, **max continuous 1.5 A** (Tj ≤105 °C). R_ILIM 15–232 kΩ.
   - Symbol: project lib `charging_station:TPS2553DBV` (`charging_station.kicad_sym` + `sym-lib-table`), pinout 1 IN, 2 GND, 3 EN, 4 FAULT, 5 ILIM, 6 OUT. Footprint SOT-23-6.
@@ -56,8 +56,11 @@ Don't put CC lines on IO2 (strapping).
 - Attach detected → enable load switch; CC rises back → disable.
 - Optional later: pad current sense (INA219 or shunt + INA180) to know when phone is actually charging.
 
+## LCSC codes
+All parts carry an `LCSC` field. 0805 kept for passives (hand soldering). None blank.
+
 ## Open items
-- Set F1 Value (2 A hold).
+- Decide how to handle P1's built-in 56 kΩ on CC (firmware thresholds / series R on IO0 / drop R7).
 - PCB: run Update PCB from Schematic (F8, replace footprints) — C1/C2 are still THT disc footprints on the board.
 - Check IO5/IO1 reset-state pulls.
 - Measure pad and headset current draw → confirm R3.

@@ -4965,6 +4965,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C165948"
+			(at 45.72 65.278 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "A6"
 			(uuid "424a8caf-05eb-4b75-b75a-153520b673c3")
 		)
@@ -5168,6 +5179,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17444"
+			(at 130.81 65.278 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c9447c1f-4f18-40c2-877c-542413520538")
 		)
@@ -5214,7 +5236,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_PTS645Sx43SMTR92"
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
 			(at 147.32 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -5238,6 +5260,17 @@
 		)
 		(property "Description" "Push button switch, generic, two pins"
 			(at 147.32 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C318884"
+			(at 147.32 84.074 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5317,6 +5350,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 64.77 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C27834"
+			(at 64.77 75.438 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5407,6 +5451,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C4360"
+			(at 155.702 59.182 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c6c8d2ec-8ac9-4397-8ed7-147e88330ed5")
 		)
@@ -5443,7 +5498,7 @@
 				)
 			)
 		)
-		(property "Value" "1812"
+		(property "Value" "2A hold"
 			(at 64.77 69.85 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5478,6 +5533,17 @@
 		)
 		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
 			(at 64.77 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20812"
+			(at 64.77 67.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5644,6 +5710,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17414"
+			(at 173.736 48.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "fda95c12-b8dc-4d9e-8b63-a5545a0ae8e3")
 		)
@@ -5716,6 +5793,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 119.38 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C4328"
+			(at 115.316 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6041,7 +6129,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C28323"
 			(at 36.83 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -6410,7 +6498,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Plug_ShenzhenJingTuoJin_918-118A2021Y40002_Vertical"
+		(property "Footprint" "charging_station:USB_C_Plug_YIYUAN_YTC-TC16S-128_Vertical"
 			(at 110.49 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -6434,6 +6522,17 @@
 		)
 		(property "Description" ""
 			(at 110.49 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2927282"
+			(at 110.49 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6712,6 +6811,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C51118"
+			(at 48.26 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "3c1ad7b8-8e54-4d5f-92e7-ad42ec81bab2")
 		)
@@ -6877,6 +6987,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17414"
+			(at 148.59 75.438 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c1d02596-7ef8-431e-8819-463b86f92481")
 		)
@@ -6947,6 +7068,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 167.64 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49678"
+			(at 159.512 45.72 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7583,6 +7715,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 89.154 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "b1795ce5-7568-41e5-ae08-5f2e0681d3f4")
 		)
@@ -7655,6 +7798,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 139.7 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17819"
+			(at 135.89 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7899,6 +8053,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17414"
+			(at 167.64 62.738 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d62b442f-beb9-4ad1-996d-9ace00c23a0f")
 		)
@@ -8057,6 +8222,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15850"
+			(at 83.566 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "64a82f61-f243-43b1-a189-a44b45ef226f")
 		)
@@ -8130,6 +8306,17 @@
 		)
 		(property "Description" "802.11 b/g/n Wi­Fi and Bluetooth 5 module, ESP32­C3 SoC, RISC­V microprocessor, On-board antenna"
 			(at 186.69 71.755 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2934560"
+			(at 188.8333 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8269,6 +8456,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17414"
+			(at 167.64 77.978 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "45eaf838-5651-4fe7-ac3d-88151b7e8952")
 		)
@@ -8348,6 +8546,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15850"
+			(at 159.766 37.846 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5528a8ed-4443-40f9-9131-b1343198408e")
 		)
@@ -8418,6 +8627,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 64.77 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C27834"
+			(at 64.77 82.042 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8509,7 +8729,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C28323"
 			(at 59.69 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -8678,6 +8898,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1972946"
+			(at 74.168 66.294 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "dc8470e8-4283-41ea-87e6-7b9945ebd0e9")
 		)
@@ -8748,6 +8979,17 @@
 		)
 		(property "Description" ""
 			(at 154.94 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C134082"
+			(at 154.94 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8969,6 +9211,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 167.64 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C28323"
+			(at 165.862 51.308 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

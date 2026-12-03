@@ -1366,6 +1366,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 157.48 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "1839e158-7bd2-47f0-b3a7-c8938be8fdac")
 		)
@@ -1442,6 +1453,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 151.13 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17407"
+			(at 153.416 126.746 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1528,6 +1550,17 @@
 		)
 		(property "Description" "Adjustable current-limited power switch 75mA-1.7A, EN active high, auto-retry, SOT-23-6"
 			(at 170.18 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C55266"
+			(at 170.18 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1625,6 +1658,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 160.02 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C4328"
+			(at 157.988 130.81 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
